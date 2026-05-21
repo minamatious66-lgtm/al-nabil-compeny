@@ -12,7 +12,7 @@ export const metadata = {
   description: "شركة النبيل للمقاولات العامة - رائدون في أعمال الإنشاءات، البنية التحتية، والتطوير العقاري بأعلى معايير الجودة.",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ar" dir="rtl" className={`${cairo.variable}`}>
       <body className="bg-brand-light text-brand-dark font-cairo antialiased overflow-x-hidden">
